@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon2.png" type="icon">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-bars"></i>
+            <img src="images/logo.png" alt="Youtube Logo" id="yt_logo">
+        </div>
+        <div class="nav-search-bar">
+        <div class="navSearch">
+        <input type="text" name="search-text" id="searchBox" placeholder="Search" autocomplete="off">
+        <div id="cross-search"><i class="fa-solid fa-xmark"></i></div>
+        <button id="search-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <div id="search-history">
+        </div>
+        </div>
+        <div class="search-mic">
+        <i class="fa-solid fa-microphone"></i>
+        </div>
+        </div>
+        <div class="nav-side">
+            <div class="nav-create">
+                <i class="fa-solid fa-plus"></i>
+                <button>Create</button>
+            </div>
+            <i class="fa-solid fa-bell"></i>
+            <div class="user-profile" id="user-profile-header">
+                N
+            </div>
+            <ul class="user-sidebar">
+                <li class="first-div">
+                    <div class="user-details">
+                    <div class="user-profile">
+                        N
+                    </div>
+                    <p style="font-size: 1.25rem;">Nikita Baranwal</p>
+                    </div>
+                    <a href="" style="align-self: center;">View your channel</a>
+                </li>
+        
+                <li class="second-div">
+                    <a href="#"><i class="ri-google-fill"></i>Google Account</a>
+                    <a href="#"><i class="ri-account-box-line"></i>Switch Account</a>
+                    <a href="#"><i class="ri-login-box-line"></i>Log out</a>
+                </li>
+        
+                <li class="third-div">
+                    <a href="#"><i class="ri-youtube-line"></i>YouTube Studio</a>
+                    <a href="#"><i class="ri-money-dollar-circle-line"></i>Purchase and Membership</a>
+                </li>
+        
+                <li class="four-div">
+                    <a href="#"><i class="ri-shield-user-line"></i>Your data in YouTube</a>
+                    <a href="#"><i class="ri-moon-line"></i>Appearance: Device theme</a>
+                    <a href="#"><i class="ri-global-line"></i>Language: British English</a>
+                    <a href="#"><i class="ri-global-line"></i>Location: India</a>
+                </li>
+        
+                <li class="five-div">
+                    <a href="#"><i class="ri-settings-4-line"></i>Settings</a>
+                    <a href="#"><i class="ri-question-line"></i>Help</a>
+                    <a href="#"><i class="ri-feedback-line"></i>Feedback</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    
+
+    <aside style="padding:1rem;">
+    <ul class="first-div">
+        <li><a href="index.html" class="nav-link home"><i class="fa-solid fa-house"></i>Home</a></li>
+        <li><a href="#" class="nav-link shorts"><img src="images/shorts.png" alt="">Shorts</a></li>
+        <li><a href="#" class="nav-link subscription"><i class="ri-tv-2-line"></i>Subscription</a></li>
+    </ul>
+
+    <ul class="second-div">
+        <li><a href="#" class="nav-link you">You <i class="fa-solid fa-angle-right"></i></a></li>
+        <li><a href="history.html" class="nav-link history"><i class="ri-history-line"></i>History</a></li>
+        <li><a href="#" class="nav-link playlists"><i class="ri-play-list-line"></i>Playlists</a></li>
+        <li><a href="#" class="nav-link yourVideos"><i class="ri-movie-line"></i>Your Videos</a></li>
+        <li><a href="#" class="nav-link watchLater"><i class="ri-time-line"></i>Watch Later</a></li>
+        <li><a href="#" class="nav-link likedVideos"><i class="ri-thumb-up-line"></i>Liked Videos</a></li>
+        <li><a href="#" class="nav-link downloads"><i class="ri-download-line"></i>Downloads</a></li>
+    </ul>
+
+    <ul class="third-div">
+        <li><h4>Subscription</h4></li>
+    </ul>
+
+    <ul class="four-div">
+        <li><h4>Explore</h4></li>
+        <li><a href="#"><i class="ri-fire-line"></i>Trending</a></li>
+        <li><a href="#"><i class="ri-shopping-bag-4-line"></i>Shopping</a></li>
+        <li><a href="#"><i class="ri-music-ai-line"></i>Music</a></li>
+        <li><a href="#"><i class="ri-film-line"></i>Films</a></li>
+        <li><a href="#"><i class="ri-rfid-line"></i>Live</a></li>
+        <li><a href="#"><i class="ri-discord-line"></i>Gaming</a></li>
+        <li><a href="#"><i class="ri-news-line"></i>News</a></li>
+        <li><a href="#"><i class="fa-solid fa-trophy"></i>Sport</a></li>
+        <li><a href="#"><i class="ri-graduation-cap-line"></i>Courses</a></li>
+        <li><a href="#"><i class="ri-handbag-line"></i>Fashion</a></li>
+        <li><a href="#"><i class="ri-router-line"></i>Podcasts</a></li>
+    </ul>
+
+    <ul class="five-div">
+        <li><h4>More from YouTube</h4></li>
+        <li><a href="#"><img src="images/ytPremium.png" alt="">YouTube Premium</a></li>
+        <li><a href="#"><img src="images/ytStudio.png" alt="">YouTube Studio</a></li>
+        <li><a href="#"><img src="images/music.png" alt="">YouTube Music</a></li>
+        <li><a href="#"><img src="images/ytKids.png" alt="">YouTube Kids</a></li>
+    </ul>
+</aside>
+
+
+    <main-content>
+        <!-- <div class="music-type"> -->
+            <ul class="music-lists">
+                <li><a href="#" class="nav-link" style="background-color: rgb(224, 224, 224); color: black;">All</a></li>
+                <li><a href="#" class="nav-link">Music</a></li>
+                <li><a href="#" class="nav-link">Mixes</a></li>
+                <li><a href="#" class="nav-link">Kapil Sharma Show</a></li>
+                <li><a href="#" class="nav-link">T-Series</a></li>
+                <li><a href="#" class="nav-link">Arijit Singh</a></li>
+                <li><a href="#" class="nav-link">Shark Tank</a></li>
+                <li><a href="#" class="nav-link">Lo-fi</a></li>
+                <li><a href="#" class="nav-link">Live</a></li>
+                <li><a href="#" class="nav-link">Jukebox</a></li>
+                <li><a href="#" class="nav-link">Tamil</a></li>
+                <li><a href="#" class="nav-link">Sports</a></li>
+            </ul>
+        <!-- </div> -->
+        <main>
+
+        </main>
+    </main-content>
+    <script>
+        document.querySelector('#user-profile-header').addEventListener("click", ()=>{
+    console.log('profile-clicked');
+    if(document.querySelector('.user-sidebar').style.display==='none'){
+        console.log("block added");
+        document.querySelector('.user-sidebar').style.display='block';
+    }
+});
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
